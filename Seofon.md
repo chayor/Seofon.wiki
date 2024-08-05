@@ -1,9 +1,9 @@
 Seofon is the third planet from the sun in Sevenspace. It is orbited by a nameless moon. It is located in the Prime Material Plane.  
 Seofon is home to seven continents:
-- Nanca'a
-- Kafira
-- Melgar
-- Akkadia
+- [Nanca'a](https://github.com/chayor/Fabulon/wiki/Nanca'a)
+- [Kafira](https://github.com/chayor/Fabulon/wiki/Kafira)
+- [Melgar](https://github.com/chayor/Fabulon/wiki/Melgar)
+- [Akkadia](https://github.com/chayor/Fabulon/wiki/Akkadia)
 - ???
 - ???
 - ???
